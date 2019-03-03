@@ -1,4 +1,6 @@
-`KtGUIShortcuts is a Swing-based DSL for GUI development in kotlin.`
+```
+KtGUIShortcuts is a Swing-based DSL for GUI development in kotlin.
+```
 This is the first sentence in the KtGUIShortcuts README.md file here on github.
 Now, these fancy words are good and all, but you might be wondering what they actually mean.
 
@@ -21,6 +23,9 @@ DSL stands for Domain-Specific Language. DSL's are commonly used where an expert
 
 And... this is it. The rest of the sentence does not use any more sophisticated words and abbreviations that weren't already explained above. Now that you have gained an understanding of KtGUIShortcuts purpose, let's rewrite the above sentence:
 ```
-Kotlin shortcuts for a graphical interface between a user and a program is a simplified programming language for the creation of graphical user interfaces based on the Swing framework for developing graphical interfaces between users and programs in the kotlin programming language.
+Kotlin shortcuts for a graphical interface between a user and a program
+is a simplified programming language for the creation of graphical user interfaces
+based on the Swing framework for developing graphical interfaces between users and programs
+in the kotlin programming language.
 ```
 I prefer the shorter sentence for brevity's sake, and I think you can see why - this paragraph will get annoying to type after a while.
