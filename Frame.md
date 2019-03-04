@@ -1,6 +1,6 @@
 Frames are the most basic parts of any application using KtGUIShortcuts. They are the top-level containers of every component in your program.
 
-# Creating a Frame
+## Creating a Frame
 ```kotlin
 val myFrame = create frame "title"
 ```
